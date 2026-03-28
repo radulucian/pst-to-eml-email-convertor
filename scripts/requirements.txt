@@ -1,0 +1,15 @@
+# Note: pypff is not available on PyPI and must be built from source.
+# Alternative: Use pst_to_mime_converter_readpst.py which uses readpst (libpst)
+# Install readpst instead:
+#   macOS: brew install libpst
+#   Ubuntu/Debian: sudo apt-get install libpst-dev pst-utils
+#   CentOS/RHEL: sudo yum install libpst-devel
+
+# If you want to use the pypff version, you need to build it from source:
+# git clone https://github.com/libyal/libpff.git
+# cd libpff/
+# ./synclibs.sh
+# ./autogen.sh
+# ./configure --enable-python
+# make && sudo make install
+# cd pypff && python setup.py build && sudo python setup.py install
